@@ -1,5 +1,3 @@
-# Swipe-able Card View For Android
-
 This library creates a custom implementation of the android card view which adds the ability to swipe the card and its content off the screen, and you'll be able to listen to card swipes and do some action.
 
 
