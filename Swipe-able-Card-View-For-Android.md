@@ -44,4 +44,13 @@ Add it in your root build.gradle at the end of repositories:
 the `swipeThreshold` attribute controls the minimum distance that the card should be dragged right or left for the swipe to get registered and for the card to get swiped off the screen.
 
 
-###
+### Step 4. Listen to Swipe in your code
+
+Add it in you Activity or Fragment code file
+
+    swipeableCardView.addOnSwipedListener {
+        //do something here
+    }
+
+
+You can find the code of the example shown in the GIF [here](https://github.com/amm965/Swipeable-CardView-Library-Example.git)
